@@ -6,6 +6,7 @@ Official logo marks for documentation and private repo presentation.
 |------|-----|
 | [`go-sequent-logo.jpg`](./go-sequent-logo.jpg) | Square / icon mark |
 | [`go-sequent-logo-horizontal.jpg`](./go-sequent-logo-horizontal.jpg) | Wordmark + mark (README, guide headers) |
+| [`intro-cover.jpg`](./intro-cover.jpg) | Article cover for [`docs/intro.zh.md`](../intro.zh.md) (16:9) |
 
 ## Meaning
 
